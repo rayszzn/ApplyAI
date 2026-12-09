@@ -1,58 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — ApplyAI</title>
-  <link rel="stylesheet" href="landing.css">
-  <style>
-    body { max-width: 680px; margin: 80px auto; padding: 0 24px; line-height: 1.8; }
-    h1 { margin-bottom: 4px; }
-    h2 { margin-top: 40px; }
-    a { color: inherit; }
-    .date { color: #888; margin-top: 0; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy | ApplyAI</title>
+<style>
+  :root { --bg:#ffffff; --text:#1a1a2e; --muted:#5b5b70; --line:#e4e4ec; --gold:#b8860b; --card:#f7f7fb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f0f1a; --text:#ececf3; --muted:#a3a3b8; --line:#2a2a40; --gold:#f0c060; --card:#17172a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 'DM Sans','Segoe UI',system-ui,-apple-system,sans-serif; }
+  header { border-bottom:1px solid var(--line); }
+  .wrap { max-width:760px; margin:0 auto; padding:0 20px; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:60px; }
+  .logo { font-weight:700; font-size:20px; color:var(--text); text-decoration:none; }
+  .logo i { color:var(--gold); font-style:italic; }
+  nav a { color:var(--muted); text-decoration:none; font-size:14px; }
+  nav a:hover { color:var(--text); }
+  main { padding:40px 0 64px; }
+  h1 { font-size:34px; line-height:1.2; margin:0 0 6px; }
+  .updated { color:var(--muted); margin:0 0 28px; font-size:14px; }
+  h2 { font-size:20px; margin:34px 0 8px; }
+  p, li { margin:0 0 12px; }
+  ul { padding-left:22px; margin:0 0 12px; }
+  a { color:var(--gold); }
+  .summary { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin:0 0 8px; }
+  .summary p { margin:0; }
+  .fill { background:#fff3a3; color:#000; padding:0 4px; border-radius:3px; }
+  footer { border-top:1px solid var(--line); color:var(--muted); font-size:14px; padding:22px 0 40px; }
+</style>
 </head>
 <body>
-  <h1>Privacy Policy- ApplyAI</h1>
-  <p class="date">Last updated: June 2026</p>
+<header>
+  <div class="wrap">
+    <a class="logo" href="/">Apply<i>AI</i></a>
+    <nav><a href="/">Home</a></nav>
+  </div>
+</header>
 
-  <h2>What we collect</h2>
+<main class="wrap">
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 9 December 2026</p>
+
+  <div class="summary">
+    <p><strong>In short:</strong> your CV, notes and example answers are saved in your browser. When you click the ApplyAI button, the relevant content and the job page text are sent through our server to Anthropic so it can write your answer. We do not sell your data.</p>
+  </div>
+
+  <p>ApplyAI is a Chrome extension that helps you write answers to job application questions. It is run by <span class="fill">[YOUR FULL NAME OR COMPANY NAME]</span>. You can contact us at <a href="mailto:hello@applyai.live">hello@applyai.live</a>.</p>
+
+  <h2>What we collect and why</h2>
   <ul>
-    <li>Name and email address (entered during signup)</li>
-    <li>Occupation category (entered during signup)</li>
+    <li><strong>Signup details.</strong> When you first install the extension you give your name, email address and occupation category, and say whether you want product updates. These are sent to a Google Sheet that we control. We use them to manage our user list and, if you opted in, to send you updates.</li>
+    <li><strong>Your CVs, notes, example answers and settings.</strong> These are saved in your browser on your device. We do not keep a copy on our servers.</li>
+    <li><strong>Content used to write an answer.</strong> When you click the ApplyAI button, the extension sends the following through our server to Anthropic, which generates the answer: the text of your active CV, your notes, your example answers, your chosen writing style, the application question, and the job title, company and job page text. This happens only when you click the button.</li>
+    <li><strong>Payments.</strong> Pro subscriptions are handled by Stripe. We do not receive or store your full card details.</li>
   </ul>
 
-  <h2>What we do NOT collect</h2>
+  <h2>Storage and retention</h2>
+  <p>Our server passes your request to Anthropic and returns the answer to you. <span class="fill">[CONFIRM BEFORE PUBLISHING: our server does not store the content you send or the answers it returns.]</span> Our server is hosted by <span class="fill">[Vercel, CONFIRM]</span>, which may keep technical logs such as your IP address and the time of a request. Anthropic processes the content under its own terms and privacy policy. We keep signup details until you ask us to delete them.</p>
+
+  <h2>Who we share data with</h2>
   <ul>
-    <li>Your CV is never uploaded or stored on our servers</li>
-    <li>We do not sell your data to third parties</li>
-    <li>We do not use cookies or tracking</li>
+    <li>Anthropic, to write your answers.</li>
+    <li>Google, which hosts the signup spreadsheet.</li>
+    <li>Stripe, to process payments.</li>
+    <li>Our hosting provider, to run our server.</li>
+  </ul>
+  <p>We do not sell your data, use it for advertising, or use it to decide whether someone is creditworthy.</p>
+
+  <h2>Chrome Web Store limited use</h2>
+  <p>The use of information received from Google APIs will adhere to the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Our legal basis (UK GDPR)</h2>
+  <p>We process the content you send to provide the service you asked for. We send product updates only if you opted in, and you can withdraw consent at any time. We also process limited technical data to keep the service secure. Some of our providers process data outside the UK, using appropriate safeguards.</p>
+
+  <h2>Your choices and rights</h2>
+  <ul>
+    <li>Remove CVs and example answers at any time in the extension.</li>
+    <li>Uninstall the extension to delete everything saved in your browser.</li>
+    <li>Email <a href="mailto:hello@applyai.live">hello@applyai.live</a> to ask us to access, correct or delete your signup details, or to stop product emails.</li>
+    <li>You can also complain to the Information Commissioner's Office at <a href="https://ico.org.uk">ico.org.uk</a>.</li>
   </ul>
 
-  <h2>How your data is used</h2>
-  <p>Your name and email are used only to manage your account and send 
-  product updates if you opted in. Your CV text is sent to Anthropic's 
-  API only when you click "Respond with ApplyAI" to generate an answer, and tailoring to your experience — 
-  it is never stored on our servers.</p>
+  <h2>Changes to this policy</h2>
+  <p>If we change this policy, we will update the date at the top of this page.</p>
+</main>
 
-  <h2>Third parties</h2>
-  <ul>
-    <li>
-      <strong>Anthropic</strong> — processes your CV and question text 
-      to generate answers. 
-      See <a href="https://anthropic.com/privacy">anthropic.com/privacy</a>
-    </li>
-  </ul>
-
-  <h2>Data deletion</h2>
-  <p>Email <a href="mailto:hello@apply-ai-sigma.vercel.app">hello@applyai.live</a> 
-  to request deletion of your data.</p>
-
-  <h2>Contact</h2>
-  <p><a href="mailto:hello@yourdomain.com">hello@applyai.live</a></p>
-
-  <br><br>
-  <a href="/">← Back to ApplyAI</a>
+<footer>
+  <div class="wrap">&copy; 2026 ApplyAI &middot; <a href="mailto:hello@applyai.live">hello@applyai.live</a></div>
+</footer>
 </body>
 </html>
